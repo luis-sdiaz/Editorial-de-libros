@@ -1,8 +1,6 @@
 # Editorial de Libros
 
-Este proyecto fue realizado en **Java** en **IntelliJ IDEA** como parte de una actividad académica de **Programación Orientada a Objetos**.
-
-La finalidad principal del trabajo fue **aplicar los tres tipos de polimorfismo vistos en clase**:
+Este proyecto fue realizado en **Java** en **IntelliJ IDEA** como parte de una actividad académica de aplicar los tres tipos de polimorfismo vistos en clase los cuales son:
 
 - **Polimorfismo paramétrico**
 - **Polimorfismo por sobrecarga**
